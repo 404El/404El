@@ -62,8 +62,7 @@ Right now I'm researching **avionics cybersecurity** for my thesis (MIL-STD-1553
 <summary><h3>📊 GitHub Stats</h3></summary>
 <br />
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=404El&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ff3d6e&icon_color=9b2cff&text_color=c9d1d9" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=404El&layout=compact&hide_border=true&bg_color=0d1117&title_color=ff3d6e&text_color=c9d1d9" alt="Top languages" />
+  <img src="./profile/stats.svg" alt="GitHub stats" />
 </p>
 </details>
 
