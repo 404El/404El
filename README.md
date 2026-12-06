@@ -1,24 +1,24 @@
 <p align="center">
-  <img src="./assets/banner.png" width="100%" alt="Eleni Mekonnen — Software Engineer · Aerospace · Security" />
+  <img src="./banner.png" width="100%" alt="Eleni Mekonnen — Software Engineer · Aerospace · Security" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=600&size=28&pause=1200&color=E8C468&center=true&vCenter=true&width=640&height=50&lines=Hi%2C+I'm+El;Software+Engineer+%C2%B7+M.S.+Computer+Science;Avionics+%26+Cybersecurity+Researcher;Computer+Vision+for+Farming" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=600&size=26&pause=1200&color=E8C468&center=true&vCenter=true&width=560&height=50&lines=Hi%2C+I'm+El;Software+Engineer;M.S.+Computer+Science;Avionics+%26+Cybersecurity;Computer+Vision+for+Farming" alt="Typing intro" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=E8C468" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0U4QzQ2OCIgZD0iTTQuOTggMy41YTIuNSAyLjUgMCAxIDEgMCA1IDIuNSAyLjUgMCAwIDEgMC01ek0zIDkuNWg0VjIxSDN6TTkuNSA5LjVoMy44djEuNmguMDVjLjUzLTEgMS44My0yLjA1IDMuNzctMi4wNSA0LjAzIDAgNC43OCAyLjY1IDQuNzggNi4xVjIxaC00di01LjFjMC0xLjIyLS4wMi0yLjc4LTEuNy0yLjc4LTEuNyAwLTEuOTYgMS4zMy0xLjk2IDIuN1YyMWgtNHoiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
   <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=E8C468" alt="Gmail" /></a>
   <a href="https://YOUR-PORTFOLIO.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=E8C468" alt="Portfolio" /></a>
-  <a href="./assets/Eleni_Mekonnen_Resume.pdf"><img src="https://img.shields.io/badge/Resume-000000?style=for-the-badge&logo=readdotcv&logoColor=E8C468" alt="Resume" /></a>
+  <a href="./Eleni_Mekonnen_Resume.pdf"><img src="https://img.shields.io/badge/Resume-000000?style=for-the-badge&logo=readdotcv&logoColor=E8C468" alt="Resume" /></a>
 </p>
 
 <p align="center">
-  <img src="./assets/cloud-divider.jpg" width="100%" alt="" />
+  <img src="./cloud-divider.jpg" width="100%" alt="" />
 </p>
 
 <p align="center">
-  <img src="./assets/headers/about.svg" width="100%" alt="About Me" />
+  <img src="./about.svg" width="100%" alt="About Me" />
 </p>
 
 <p align="center">
@@ -26,26 +26,23 @@
 </p>
 
 <p align="center">
-  I build software for systems where it has to work every time: aerospace, embedded systems,<br />
-  and the security that protects them.
+  I build software for systems where it has to work every time: aerospace, embedded systems, and the security that protects them.
 </p>
 
 <p align="center">
-  Right now I'm researching <b>avionics cybersecurity</b> (MIL-STD-1553 bus security), working on<br />
-  <b>computer vision for farming</b>, and serving as Vice President of <b>NSBE VSU</b>.<br />
-  Most of my time goes into Python, C++, Linux, and Android, and I'm getting deeper into DevOps.
+  Right now I'm researching <b>avionics cybersecurity</b> (MIL-STD-1553 bus security), working on <b>computer vision for farming</b>, and serving as Vice President of <b>NSBE VSU</b>. Most of my time goes into Python, C++, Linux, and Android, and I'm getting deeper into DevOps.
 </p>
 
 <p align="center">
-  <img src="./assets/golden-record.jpg" width="80%" alt="Voyager Golden Record" />
+  <img src="./golden-record.jpg" width="80%" alt="Voyager Golden Record" />
 </p>
 
 <p align="center">
-  <img src="./assets/cloud-divider.jpg" width="100%" alt="" />
+  <img src="./cloud-divider.jpg" width="100%" alt="" />
 </p>
 
 <p align="center">
-  <img src="./assets/headers/contributions.svg" width="100%" alt="Contributions" />
+  <img src="./contributions.svg" width="100%" alt="Contributions" />
 </p>
 
 <p align="center">
@@ -53,7 +50,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/headers/stack.svg" width="100%" alt="Tech Stack" />
+  <img src="./stack.svg" width="100%" alt="Tech Stack" />
 </p>
 
 <p align="center">
@@ -61,7 +58,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/headers/stats.svg" width="100%" alt="GitHub Stats" />
+  <img src="./stats.svg" width="100%" alt="GitHub Stats" />
 </p>
 
 <p align="center">
@@ -69,5 +66,5 @@
 </p>
 
 <p align="center">
-  <img src="./assets/cloud-divider.jpg" width="100%" alt="" />
+  <img src="./cloud-divider.jpg" width="100%" alt="" />
 </p>
