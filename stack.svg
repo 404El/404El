@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 70" width="800" height="70">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#b8862b"/><stop offset=".5" stop-color="#f5dc9a"/><stop offset="1" stop-color="#b8862b"/></linearGradient>
+<linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#e8c468" stop-opacity="0"/><stop offset="1" stop-color="#e8c468" stop-opacity=".8"/></linearGradient>
+<linearGradient id="r" x1="1" x2="0"><stop offset="0" stop-color="#e8c468" stop-opacity="0"/><stop offset="1" stop-color="#e8c468" stop-opacity=".8"/></linearGradient></defs>
+<text x="400" y="44" text-anchor="middle" fill="url(#g)" font-family="'Cormorant Garamond','Playfair Display',Didot,'Bodoni 72',Georgia,'Times New Roman',serif" font-size="30" font-style="italic" letter-spacing="3">Tech Stack</text>
+<rect x="60" y="34" width="200" height="1" fill="url(#l)"/>
+<rect x="540" y="34" width="200" height="1" fill="url(#r)"/>
+<path d="M340 34 l5 -5 l5 5 l-5 5 z" fill="#e8c468" opacity="0"/>
+</svg>
