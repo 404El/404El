@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0U4QzQ2OCIgZD0iTTQuOTggMy41YTIuNSAyLjUgMCAxIDEgMCA1IDIuNSAyLjUgMCAwIDEgMC01ek0zIDkuNWg0VjIxSDN6TTkuNSA5LjVoMy44djEuNmguMDVjLjUzLTEgMS44My0yLjA1IDMuNzctMi4wNSA0LjAzIDAgNC43OCAyLjY1IDQuNzggNi4xVjIxaC00di01LjFjMC0xLjIyLS4wMi0yLjc4LTEuNy0yLjc4LTEuNyAwLTEuOTYgMS4zMy0xLjk2IDIuN1YyMWgtNHoiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/eleni-mekonnen-a90417253//"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0U4QzQ2OCIgZD0iTTQuOTggMy41YTIuNSAyLjUgMCAxIDEgMCA1IDIuNSAyLjUgMCAwIDEgMC01ek0zIDkuNWg0VjIxSDN6TTkuNSA5LjVoMy44djEuNmguMDVjLjUzLTEgMS44My0yLjA1IDMuNzctMi4wNSA0LjAzIDAgNC43OCAyLjY1IDQuNzggNi4xVjIxaC00di01LjFjMC0xLjIyLS4wMi0yLjc4LTEuNy0yLjc4LTEuNyAwLTEuOTYgMS4zMy0xLjk2IDIuN1YyMWgtNHoiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
   <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=E8C468" alt="Gmail" /></a>
   <a href="https://YOUR-PORTFOLIO.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=E8C468" alt="Portfolio" /></a>
   <a href="./Eleni_Mekonnen_Resume.pdf"><img src="https://img.shields.io/badge/Resume-000000?style=for-the-badge&logo=readdotcv&logoColor=E8C468" alt="Resume" /></a>
