@@ -62,7 +62,7 @@
 </p>
 
 <p align="center">
-  <img src="./profile/stats.svg" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&bg_color=0d1117&title_color=E8C468&text_color=c9d1d9&icon_color=E8C468&border_color=e4e2e2" alt="GitHub stats" />
 </p>
 
 <p align="center">
